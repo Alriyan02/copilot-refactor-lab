@@ -32,5 +32,7 @@ def sum_of_squares(numbers):
     Returns:
         The sum of each number squared.
     """
+
+    
     # sum_of_squares has been simplified
     return sum(n * n for n in numbers)
