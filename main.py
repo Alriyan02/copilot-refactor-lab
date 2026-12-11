@@ -7,6 +7,7 @@ def bubble_sort(numbers):
     Returns:
         list: The sorted list of numbers.
     """
+    
     # bubble_sort has been refactored
     for i in range(len(numbers) - 1):
         swapped = False
